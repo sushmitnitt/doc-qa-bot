@@ -4,7 +4,8 @@ A question-answering bot over a small set of research papers. It retrieves the m
 
 The part I spent the most time on is the **benchmark**: instead of picking chunk sizes and models by feel, I measured retrieval quality on a hand-written test set.
 
-<!-- Add a demo GIF here: ![demo](demo.gif) -->
+![Demo of the Document QA Bot](demo.gif)
+*Illustrative animation of the UI using a real question, answer and sources from the project.*
 
 ## How it works
 
